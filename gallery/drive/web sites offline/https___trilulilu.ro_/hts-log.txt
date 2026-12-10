@@ -1,0 +1,33 @@
+HTTrack3.52-0 launched on Thu, 10 Dec 2026 20:46:12 at https://trilulilu.ro/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -WC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://trilulilu.ro/#httrack-bundle=trilulilu.ro -O1 "C:\My Web Sites\https___trilulilu.ro_" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+20:46:17	Info: 	(wizard) answer '5' (n=5) for https://fonts.gstatic.com/: allowed, filters: +fonts.gstatic.com/*
+20:46:20	Info: 	(wizard) answer '5' (n=5) for https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;500;700;900&family=Fredoka+One&display=swap: allowed, filters: +fonts.googleapis.com/*
+20:46:25	Info: 	(wizard) answer '5' (n=5) for https://www.googletagmanager.com/gtag/js?id=UA-195325726-1: allowed, filters: +www.googletagmanager.com/gtag/*
+20:46:28	Info: 	(wizard) answer '5' (n=5) for https://static.hotjar.com/c/hotjar-: allowed, filters: +static.hotjar.com/c/*
+20:46:34	Info: 	(wizard) answer '5' (n=5) for https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092: allowed, filters: +static.cloudflareinsights.com/beacon.min.js/*
+20:46:35	Error: 	"Not Found" (404) at link https://fonts.gstatic.com/ (from https://trilulilu.ro/)
+20:46:41	Info: 	(wizard) answer '5' (n=5) for https:///: allowed, filters: +/*
+20:46:46	Info: 	(wizard) answer '0' (n=0) for https://www.google.com/ccm/geo: forbidden, filters: -www.google.com/ccm/geo
+20:46:49	Info: 	(wizard) answer '0' (n=0) for https://www.youtube.com/: forbidden, filters: -www.youtube.com/
+20:46:50	Error: 	"Not Found" (404) at link https://static.hotjar.com/c/hotjar- (from https://trilulilu.ro/)
+20:46:50	Error: 	"Not Found" (404) at link https://trilulilu.ro/terms-conditions (from https://trilulilu.ro/)
+20:46:50	Error: 	"Not Found" (404) at link https://trilulilu.ro/privacy-policy (from https://trilulilu.ro/)
+20:46:57	Info: 	(wizard) answer '0' (n=0) for https://digitap.activehosted.com/proc.php?: forbidden, filters: -digitap.activehosted.com/proc.php?
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/analytics.js (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/_/service_worker/ (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/sw_iframe.html (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/gtm.js (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/ec.js (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/recaptcha.js (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/linkid.js (from https://www.googletagmanager.com/gtag/js?id=UA-195325726-1)
+20:47:37	Error: 	"Not Found" (404) at link https://trilulilu.ro/cdn-cgi/l/email-protection (from https://trilulilu.ro/terms-conditions.html)
+
+HTTrack Website Copier/3.52-0 mirror complete in 1 minutes 25 seconds : 41 links scanned, 23 files written (3725136 bytes overall) [3341652 bytes received at 39313 bytes/sec], 1066141 bytes transferred using HTTP compression in 28 files, ratio 40%, 2.0 requests per connection
+(12 errors, 0 warnings, 9 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
