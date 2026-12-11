@@ -1,0 +1,76 @@
+; Shieldm.INF 
+; Windows 2000 installation file for installing the shieldm driver
+; Copyright (c) 1990-2000 Microsoft Corporation All rights Reserved
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=ShieldDisk
+ClassGuid={78A1C314-4526-11d3-B88D-00C04FAD5171}
+Provider=%MSFT%
+DriverVer=07/29/2014,6.3.9600.16384
+CatalogFile.NTAMD64 = shieldmamd64.cat
+CatalogFile.NTX86 = shieldmnt86.cat
+PnpLockdown=1
+
+[DestinationDirs]
+DefaultDestDir = 12
+
+[ClassInstall32]
+Addreg=SampleClassReg
+
+[SampleClassReg]
+HKR,,,0,%ClassName%
+HKR,,Icon,,-5
+
+[DiskCopyfiles]
+Shieldm.sys
+
+[SourceDisksNames]
+1=%InstDisk%,
+
+[SourceDisksFiles]
+Shieldm.sys=1
+
+[Manufacturer]
+%MSFT% = DiskDevice,NTAMD64,NTX86
+
+[DiskDevice.NTX86]
+%DiskDevDesc% = DiskInstall, ROOT\Shieldm
+
+[DiskDevice.NTAMD64]
+%DiskDevDesc% = DiskInstall, ROOT\Shieldm
+
+[DiskInstall.NT]
+CopyFiles = DiskCopyfiles
+
+[DiskInstall.NT.Services]
+AddService = Shieldm, %SPSVCINST_ASSOCSERVICE%, DiskServiceInst
+
+[DiskInstall.NT.HW]
+AddReg=DiskAddReg
+
+[DiskServiceInst]
+ServiceType   = %SERVICE_KERNEL_DRIVER%
+StartType     = %SERVICE_BOOT_START%
+ErrorControl  = %SERVICE_ERROR_NORMAL%
+DisplayName   = %DiskServiceDesc%
+ServiceBinary = %12%\Shieldm.sys
+AddReg        = DiskAddReg
+
+[DiskAddReg]
+;HKR, "Parameters", "DriveLetter",       %REG_SZ%,    "Z:"
+
+[Strings]
+MSFT            = "Microsoft"
+ClassName       = "Shield Disk Driver"
+DiskDevDesc     = "Shieldm Driver"
+DiskServiceDesc = "Shieldm Driver"
+InstDisk        = "Shieldm Install Disk"
+;*******************************************
+;Handy macro substitutions (non-localizable)
+SPSVCINST_ASSOCSERVICE = 0x00000002
+SERVICE_KERNEL_DRIVER  = 1
+SERVICE_BOOT_START     = 0
+SERVICE_ERROR_NORMAL   = 1
+REG_DWORD              = 0x00010001
+REG_SZ                 = 0x00000000
